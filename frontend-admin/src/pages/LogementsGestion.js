@@ -104,7 +104,7 @@ const LogementsGestion = () => {
               items: [
                 { label: statsData.villasLabel1 || 'Villas Duplex 4P', value: statsData.villasValue1 || 75 },
                 { label: statsData.villasLabel2 || 'Villas Duplex 5P', value: statsData.villasValue2 || 30 },
-                { label: statsData.villasLabel3 || 'Villas Triplex 6P', value: statsData.villasValue3 || 10 }
+                { label: statsData.villasLabel3 || 'Villas Triplex 8P', value: statsData.villasValue3 || 10 }
               ]
             }];
           }

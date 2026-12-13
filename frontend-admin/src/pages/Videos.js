@@ -1096,7 +1096,7 @@ const Videos = () => {
     },
     {
       type: 'villa-triplex-6p',
-      title: 'Villa Triplex 6 Pièces',
+      title: 'Villa Triplex 8 Pièces',
       description: 'Image affichée dans la rubrique Logements pour ce type',
       icon: <FaHome />,
       color: '#059669'

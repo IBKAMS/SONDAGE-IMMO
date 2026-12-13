@@ -323,7 +323,7 @@ const Questionnaire = () => {
           options: [
             'Villa Duplex 4 pièces (150 m²) - 120 millions FCFA',
             'Villa Duplex 5 pièces (250 m²) - 150 millions FCFA',
-            'Villa Triplex 6 pièces (300 m²) - 250 millions FCFA',
+            'Villa Triplex 8 pièces (300 m²) - 250 millions FCFA',
             'Indécis'
           ],
           tooltip: 'Sélectionnez le type de logement qui correspond à vos besoins et votre budget',

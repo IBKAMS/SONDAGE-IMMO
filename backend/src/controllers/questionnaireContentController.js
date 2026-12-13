@@ -229,7 +229,7 @@ const defaultContent = {
           options: [
             { label: 'Villa Duplex 4 pièces (150 m²) - 120 millions FCFA', value: 'Villa Duplex 4 pièces (150 m²) - 120 millions FCFA' },
             { label: 'Villa Duplex 5 pièces (250 m²) - 150 millions FCFA', value: 'Villa Duplex 5 pièces (250 m²) - 150 millions FCFA' },
-            { label: 'Villa Triplex 6 pièces (300 m²) - 250 millions FCFA', value: 'Villa Triplex 6 pièces (300 m²) - 250 millions FCFA' },
+            { label: 'Villa Triplex 8 pièces (300 m²) - 250 millions FCFA', value: 'Villa Triplex 8 pièces (300 m²) - 250 millions FCFA' },
             { label: 'Indécis', value: 'Indécis' }
           ]
         },

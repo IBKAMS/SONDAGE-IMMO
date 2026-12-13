@@ -81,15 +81,15 @@ export const logements = [
     actif: true
   },
 
-  // VILLA TRIPLEX 6 PIÈCES
+  // VILLA TRIPLEX 8 PIÈCES
   {
     id: "LOG-003",
     reference: "VT6P-01",
     type: "Villa Triplex",
-    nom: "Villa Triplex 6 Pièces",
+    nom: "Villa Triplex 8 Pièces",
     superficie: 300,
-    nombrePieces: 6,
-    nombreChambres: 5,
+    nombrePieces: 8,
+    nombreChambres: 6,
     nombreSallesBain: 5,
     nombreWC: 5,
     etage: "R+2",
